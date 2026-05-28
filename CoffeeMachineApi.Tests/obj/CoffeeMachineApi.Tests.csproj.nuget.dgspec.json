@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj": {}
+    "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj": {}
   },
   "projects": {
-    "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj": {
+    "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj",
+        "projectUniqueName": "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj",
         "projectName": "CoffeeMachineApi.Tests",
-        "projectPath": "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj",
+        "projectPath": "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\CoffeeMachineApi.Tests.csproj",
         "packagesPath": "C:\\Users\\Kinoh-PC\\.nuget\\packages\\",
-        "outputPath": "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\obj\\",
+        "outputPath": "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj": {
-                "projectPath": "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj"
+              "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj": {
+                "projectPath": "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj"
               }
             }
           }
@@ -375,14 +375,14 @@
         }
       }
     },
-    "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj": {
+    "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj",
+        "projectUniqueName": "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj",
         "projectName": "CoffeeMachineApi",
-        "projectPath": "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj",
+        "projectPath": "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\CoffeeMachineApi.csproj",
         "packagesPath": "C:\\Users\\Kinoh-PC\\.nuget\\packages\\",
-        "outputPath": "d:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\obj\\",
+        "outputPath": "D:\\Personal File\\Other\\RDY Technical Assessment Test\\CoffeeMachine\\CoffeeMachineApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
